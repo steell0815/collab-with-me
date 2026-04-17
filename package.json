@@ -21,7 +21,7 @@
     "build:ci": "npm run build && node ./scripts/inject-version.js"
   },
   "devDependencies": {
-    "typescript": "^5.4.5",
+    "typescript": "^6.0.3",
     "vitest": "^4.0.18"
   }
 }
