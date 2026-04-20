@@ -9,7 +9,7 @@
     "oauth4webapi": "^3.8.5",
     "openid-client": "^6.8.2",
     "tsx": "^4.21.0",
-    "uuid": "^13.0.0"
+    "uuid": "^14.0.0"
   },
   "scripts": {
     "dev": "tsx src/server.ts",
